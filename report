@@ -1,0 +1,9 @@
+Homework 4: Analyze a Dataset of Your Choice Report
+
+For this assignment, I created a small dataset called "students.csv" using Google Sheets. It has a list of ten students with their names, ages, and grade levels (Freshman through Senior). 
+
+I loaded the dataset into a pandas DataFrame and used several basic pandas operations to explore and analyze the data. These included viewing the first 5 rows with "head()" operation, checking the structure with "info()" operation, and examined the summary statistics using the "describe()" operation. 
+
+I also practiced indexing with both "loc" and "iloc", I filtered rows based on conditions (such as selecting students over age 20, seniors over age 20, etc), added a new column, removed it using ".drop()", and used "groupby()" to calculate the average age in each grade.
+
+From these operations, I observed clear patterns—such as seniors being older on average, which is expected, and freshmen having the lowest average age. The dataset was very small and clean, so there were no missing values or unusual results. Because it was manually created, it also had consistent formatting and no irregularities. Overall, this dataset provided a simple but effective way to practice essential pandas skills.
